@@ -1,0 +1,7 @@
+algoritmo,mean,max
+BFS,1.0,1.0
+IDDFS,1.0,1.0
+Gulosa (Manhattan),1.979,3.417
+A* (Pecas fora),1.0,1.0
+A* (Manhattan),1.0,1.0
+A* (Conflito linear),1.0,1.0

@@ -1,0 +1,7 @@
+algoritmo,resolvidos,expandidos_med,expandidos_media,fronteira_med,tempo_med_ms,passos_medio
+BFS,100.0,81932.5,83453.9,22387.0,131.7,22.4
+IDDFS,18.5,200001.0,182078.3,0.0,295.8,17.7
+Gulosa (Manhattan),100.0,301.5,296.3,205.5,1.4,44.5
+A* (Pecas fora),100.0,8309.0,12143.4,4699.0,37.3,22.4
+A* (Manhattan),100.0,490.0,843.7,296.0,2.5,22.4
+A* (Conflito linear),100.0,250.0,435.7,156.5,3.0,22.4
